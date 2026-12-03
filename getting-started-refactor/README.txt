@@ -1,0 +1,3 @@
+Hello, I decided to refactor Assignment 0. The reason being it was bugging me the entire quarter I didn't get full points on this assignment. I decided to fix the bug that was causing the
+error before I implemented my new feature to the assignment. After fixing that issue, I created a new class known as blocks. This class holds the function print_blocks which is used to
+print the amount of requested blocks by the user. 
